@@ -1,0 +1,12 @@
+# Scala
+target/
+.bsp/
+.metals/
+.bloop/
+.idea/
+project/metals.sbt
+project/project/
+
+# Puzzle inputs (not to be published)
+src/main/resources/day*.txt
+.vscode/launch.json

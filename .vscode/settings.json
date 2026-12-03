@@ -1,0 +1,10 @@
+{
+    "files.watcherExclude": {
+        "**/target/**": true
+    },
+    "metals.scalafmtConfigPath": ".scalafmt.conf",
+    "[scala]": {
+        "editor.defaultFormatter": "scalameta.metals",
+        "editor.formatOnSave": true
+    }
+}
