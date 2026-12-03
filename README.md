@@ -1,6 +1,7 @@
 # Advent of Code 2026
 
-Solutions en Scala 3, une énigme par jour. Il faut un JDK et sbt.
+Solutions en Scala 3 aux énigmes de [Advent of Code 2026](https://adventofcode.com/2026), une par jour.
+Il faut un JDK et sbt.
 
 ## Lancer
 
