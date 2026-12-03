@@ -1,7 +1,8 @@
 import utils.readLines
 
 val days: Map[Int, () => Unit] = Map(
-  1 -> (() => day01.run())
+  1 -> (() => day01.run()),
+  2 -> (() => day02.run()),
 )
 
 @main def main(args: String*): Unit =
